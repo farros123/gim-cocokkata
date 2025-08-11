@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* tambahan style kecil untuk efek */
+.drag-item {
+  transition: all 0.18s ease;
+}
+.drag-item:hover { transform: scale(1.03); }
+.drop-zone { transition: background-color .18s, border-color .18s; }
+.drop-zone.drag-over { background-color: #dbeafe; border-color: #3b82f6; }
+.matched { background-color: #dcfce7 !important; border-color: #16a34a !important; }
+.wrong { background-color: #fef2f2 !important; border-color: #dc2626 !important; animation: shake .5s ease-in-out; }
+@keyframes shake {
+  0%,100%{transform:translateX(0)}
+  25%{transform:translateX(-6px)}
+  75%{transform:translateX(6px)}
+}
